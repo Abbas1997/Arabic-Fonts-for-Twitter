@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <title>Arabic Fonts for Twitter</title>
+    <style>
+        .body {
+            height: 100%;
+            width: 100%;
+            padding: 15px;
+        }
+        .arabic {
+            font-family: MyFont;
+            font-size: larger;
+            font-weight: 700;
+        }
+        .arabic-tab {
+            font-family: MyFont;
+            font-weight: 700;
+        }
+        .root {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .containerSize {
+            width: 350px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 1.25em;
+            padding-right: 1.25em;
+        }
+
+        .mBox {
+            max-width: 350px;
+        }
+    </style>
+</head>
+<body class="body">
+    <div class="root">
+        <div class="tabs is-fullwidth m-0">
+            <ul>
+                <!-- <li class="is-active" id="tabEnglish">
+                    <a id="linkEnglish">English</a>
+                </li>
+                <li id="tabArabic">
+                    <a id="linkArabic" class="arabic">العربية</a>
+                </li> -->
+                <li class="is-active" id="tabEnglish"><a id="linkEnglish">English</a></li>
+                <li id="tabArabic"><a id="linkArabic" class="arabic-tab">العربية</a></li>
+            </ul>
+        </div>
+        <div id="en" class="body-en root">
+            <div class="message is-info mBox m-0">
+                <div class="message-header">Thank you for downloading this extension.</div>
+                <div class="message-body m-0">
+                    This extension lets you change the font and increase the text size of tweets. It's primarily designed
+                    for Arabic tweets.
+                    <!-- <br />
+                    <a>Please share your feedback.</a> -->
+                </div>
+            </div>
+            <!-- <div class="message is-small is-warning">
+                <div class="message-body">Font size may not change with the default font.</div>
+            </div>                     -->
+            <div class="containerSize">
+                <p class="sizeLabel">Select Font</p>
+                <div class="sizeToolbar">
+                    <select id="selectFont">
+                        <option value="defaultFont">Default</option>
+                        <option value="scheher">Scheherazade New</option>
+                        <option value="amiri">Amiri</option>
+                        <!-- <option value="noto">Noto</option> -->
+                        <option value="notonaskh">Noto Naskh Arabic</option>
+                        <option value="notosans">Noto Sans Arabic</option>
+                        <option value="nastaliq">Noto Nastaliq Urdu</option>
+                    </select>
+                </div>
+            </div>
+            <div class="containerSize">
+                <p class="sizeLabel">Select Font Size</p>
+                <div class="sizeToolbar">
+                    <select id="selectSize">
+                        <option value="defaultSize">Default</option>
+                        <option value="large">Large</option>
+                        <option value="larger">Larger</option>
+                    </select>
+                </div>
+            </div>   
+        </div>
+        <div id="ar" class="body-ar root is-hidden">
+            <div class="message is-info mBox m-0" style="direction: rtl;">
+                <div class="message-header arabic">شكرًا لتحميلك هذا الامتداد</div>
+                <div class="message-body m-0 arabic">                
+                    يتيح لك هذا الامتداد تغيير الخط وزيادة حجم نص التغريدات. وهو مصمم بشكل أساسي للتغريدات باللغة العربية
+                    <!-- <br />
+                    <a class="arabic" style="direction: rtl;">يرجى مشاركة ملاحظاتك</a> -->
+                </div>
+            </div>
+            <!-- <div class="message is-small is-warning">
+                <div class="message-body arabic" style="direction: rtl;">قد لا يتغير حجم الخط مع الخط الافتراضي</div>
+            </div>  -->
+            <div class="containerSize" style="direction: rtl;">
+                <p class="sizeLabel arabic">اختر الخط</p>
+                <div class="sizeToolbar">
+                    <select id="selectFontAr">
+                        <option value="defaultFont">Default</option>
+                        <option value="scheher">Scheherazade New</option>
+                        <option value="amiri">Amiri</option>
+                        <!-- <option value="noto">Noto</option> -->
+                        <option value="notonaskh">Noto Naskh Arabic</option>
+                        <option value="notosans">Noto Sans Arabic</option>
+                        <option value="nastaliq">Noto Nastaliq Urdu</option>
+                    </select>
+                </div>
+            </div>
+            <div class="containerSize" style="direction: rtl;">
+                <p class="sizeLabel arabic">اختر حجم الخط</p>
+                <div class="sizeToolbar">
+                    <select id="selectSizeAr">
+                        <option value="defaultSize">الافتراضي</option>
+                        <option value="large">كبير</option>
+                        <option value="larger">أكبر</option>
+                    </select>
+                </div>
+            </div>           
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
